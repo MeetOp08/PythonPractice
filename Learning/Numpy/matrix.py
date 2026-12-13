@@ -134,7 +134,7 @@ import numpy as np
 # print(np.where(rainfall>800,800,rainfall))
 
 # #Extract values that are either greater than 500 AND less than 900.
-# print(rainfall[(rainfall>500)&(rainfall<900)])
+    # print(rainfall[(rainfall>500)&(rainfall<900)])
 
 rainfall = np.array([120, 450, 800, 300, 950])
 

@@ -3,7 +3,7 @@ import numpy as np
 rainfall = np.array([450, 120, 800, 300, 950, 600])
 #Sorting
 # print(np.sort(rainfall))#Accending
-# print(np.sort(rainfall )[::-1])#Deccending
+# print(np.sort(rainfall)[::-1])#Deccending
 # print(rainfall)
 
 # #Searching

@@ -30,7 +30,7 @@ import numpy as np
 
 # # Step 2 — Calculate the difference from the mean
 # #Value	Difference from mean
-# # 2     	2 − 4 = -2
+# # 2     	    2 − 4 = -2
 # # 4	        4 − 4 = 0
 # # 6	        6 − 4 = 2 
 
@@ -38,7 +38,7 @@ import numpy as np
 
 # # We square them so that negative and positive differences don't cancel each other out.
 # # Difference	Squared difference
-# # -2	                4
+# # -2	                    4
 # # 0	                    0
 # # 2	                    4
 
